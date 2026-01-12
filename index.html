@@ -1,99 +1,153 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chilli Chopper | The Ultimate Flavor Punch</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="https://unpkg.com/feather-icons"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buddies Euphoria | Premium Fast Food</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Sticky Navbar -->
-  <header class="header">
+    <nav class="navbar navbar-expand-lg sticky-top custom-nav">
     <div class="container">
-      <h1 class="logo">Chilli Chopper</h1>
-      <nav class="nav-desktop">
-        <a href="#home">Home</a>
-        <a href="#menu">Menu</a>
-        <a href="#about">About</a>
-        <a href="https://wa.me/923001234567" target="_blank" class="btn">Order via WhatsApp</a>
-      </nav>
-      <div class="mobile-toggle" id="menu-toggle">
-        <i data-feather="menu"></i>
-      </div>
+        <a class="navbar-brand" href="#">
+            BUDDIES<span class="text-yellow">EUPHORIA</span>
+        </a>
+
+        <div class="nav-search d-none d-lg-flex">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search for your favorite burger...">
+        </div>
+
+        <div class="nav-right d-flex align-items-center gap-3">
+            <a href="https://wa.me/923000000000" class="nav-whatsapp d-none d-sm-flex">
+                <i class="fa-brands fa-whatsapp"></i> <span>Order Now</span>
+            </a>
+            
+            <div class="nav-cart" id="cart-icon">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count">0</span>
+            </div>
+
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <i class="fa-solid fa-bars-staggered text-white fs-3"></i>
+            </button>
+        </div>
+
+        <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+            <ul class="navbar-nav align-items-center gap-2">
+                <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#burgers">Burgers</a></li>
+                <li class="nav-item"><a class="nav-link" href="#fries">Fries</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
     </div>
-    <div class="nav-mobile" id="mobile-menu">
-      <a href="#home">Home</a>
-      <a href="#menu">Menu</a>
-      <a href="#about">About</a>
-      <a href="https://wa.me/923001234567" target="_blank" class="btn">Order via WhatsApp</a>
+</nav>
+
+    <section id="home" class="hero-section d-flex align-items-center">
+        <div class="container text-center" data-aos="zoom-in">
+            <h1 class="display-2 fw-bold mb-3">CRUNCHY. JUICY. <span class="text-yellow">EUPHORIC.</span></h1>
+            <p class="lead mb-4 text-light">Experience the boldest flavors in Gujranwala. Hand-crafted burgers, loaded fries, and more.</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#burgers" class="btn-main">View Menu</a>
+                <a href="https://wa.me/923000000000" class="btn-outline">Order via WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="burgers" class="py-5">
+    <div class="container">
+        <h2 class="section-heading mb-5" data-aos="fade-right">Signature <span class="text-yellow">Burgers</span></h2>
+        <div class="row g-4">
+            <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up">
+                <div class="food-card">
+                    <div class="img-box"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=400"></div>
+                    <div class="card-content p-3 text-center">
+                        <h6>Euphoria Classic</h6>
+                        <span class="price">Rs. 850</span>
+                        <button class="add-cart-btn mt-2">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                <div class="food-card">
+                    <div class="img-box"><img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?q=80&w=400"></div>
+                    <div class="card-content p-3 text-center">
+                        <h6>Beef Smash</h6>
+                        <span class="price">Rs. 1,150</span>
+                        <button class="add-cart-btn mt-2">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                <div class="food-card">
+                    <div class="img-box"><img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?q=80&w=400"></div>
+                    <div class="card-content p-3 text-center">
+                        <h6>Fire House</h6>
+                        <span class="price">Rs. 920</span>
+                        <button class="add-cart-btn mt-2">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                <div class="food-card">
+                    <div class="img-box"><img src="https://images.unsplash.com/photo-1606755962773-d32172e7a202?q=80&w=400"></div>
+                    <div class="card-content p-3 text-center">
+                        <h6>The Monster</h6>
+                        <span class="price">Rs. 1,450</span>
+                        <button class="add-cart-btn mt-2">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
-  </header>
+</section>
 
-  <!-- Hero Section -->
-  <section id="home" class="hero">
-    <div class="container hero-content">
-      <h2>The Ultimate Flavor Punch</h2>
-      <p>Gujranwala's boldest flavors, served hot & fresh</p>
-      <a href="https://wa.me/923001234567" target="_blank" class="btn hero-btn">Call Now</a>
+<section id="fries" class="py-5 bg-dark-soft">
+    <div class="container">
+        <h2 class="section-heading mb-5" data-aos="fade-right">Loaded <span class="text-yellow">Fries</span></h2>
+        <div class="row g-4">
+            <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up"><div class="food-card"><div class="img-box"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?q=80&w=400"></div><div class="card-content p-3 text-center"><h6>Animal Fries</h6><span class="price">Rs. 550</span><button class="add-cart-btn mt-2">Add to Cart</button></div></div></div>
+            <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100"><div class="food-card"><div class="img-box"><img src="https://images.unsplash.com/photo-1630384066242-17a17833f147?q=80&w=400"></div><div class="card-content p-3 text-center"><h6>Cheesy Blast</h6><span class="price">Rs. 480</span><button class="add-cart-btn mt-2">Add to Cart</button></div></div></div>
+            <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200"><div class="food-card"><div class="img-box"><img src="https://images.unsplash.com/photo-1585109649139-366815a0d713?q=80&w=400"></div><div class="card-content p-3 text-center"><h6>Curly Fries</h6><span class="price">Rs. 350</span><button class="add-cart-btn mt-2">Add to Cart</button></div></div></div>
+            <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300"><div class="food-card"><div class="img-box"><img src="https://images.unsplash.com/photo-1518013431117-eb1465fd5752?q=80&w=400"></div><div class="card-content p-3 text-center"><h6>Garlic Mayo</h6><span class="price">Rs. 420</span><button class="add-cart-btn mt-2">Add to Cart</button></div></div></div>
+        </div>
     </div>
-  </section>
+</section>
 
-  <!-- Menu Section -->
-  <section id="menu" class="menu-section">
-    <h3>Our Menu</h3>
-    <div class="menu-grid">
+    <footer id="contact" class="footer-sec pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <div class="col-md-4">
+                    <h4 class="text-yellow fw-bold">Buddies Euphoria</h4>
+                    <p class="text-secondary">Providing the best quality food with the taste of euphoria.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-white">Location & Timing</h5>
+                    <p class="text-secondary mb-1"><i class="fa-solid fa-location-dot text-yellow me-2"></i> Liberty Market, Sialkot Road, Gujranwala</p>
+                    <p class="text-secondary"><i class="fa-solid fa-clock text-yellow me-2"></i> Open 12:00 PM - 1:00 AM</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-white">Quick Connect</h5>
+                    <div class="social-icons d-flex gap-3 fs-4 mt-2">
+                        <a href="#" class="text-yellow"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="text-yellow"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="text-yellow"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <p class="text-center text-muted small mt-4">© 2026 Buddies Euphoria | Powered by AM Stack</p>
+        </div>
+    </footer>
 
-      <!-- Continental -->
-      <div class="menu-card">
-        <h4>Continental</h4>
-        <ul>
-          <li><span>Mac & Cheese Pasta</span><span>Rs. 850</span></li>
-          <li><span>Thai Sweet Chicken</span><span>Rs. 950</span></li>
-        </ul>
-        <img src="https://images.unsplash.com/photo-1604908177530-20644580f7b1?crop=entropy&cs=tinysrgb&fit=max&h=200&w=300" alt="Continental">
-      </div>
-
-      <!-- Desi Special -->
-      <div class="menu-card">
-        <h4>Desi Special</h4>
-        <ul>
-          <li><span>Chicken Tawa</span><span>Rs. 1,200</span></li>
-          <li><span>Mutton Karahi</span><span>Rs. 1,500</span></li>
-        </ul>
-        <img src="https://images.unsplash.com/photo-1617196034036-01a0d4b865d3?crop=entropy&cs=tinysrgb&fit=max&h=200&w=300" alt="Desi Special">
-      </div>
-
-      <!-- Fast Food -->
-      <div class="menu-card">
-        <h4>Fast Food</h4>
-        <ul>
-          <li><span>Signature Burgers</span><span>Rs. 700</span></li>
-          <li><span>Loaded Fries</span><span>Rs. 450</span></li>
-        </ul>
-        <img src="https://images.unsplash.com/photo-1550317138-10000687a72b?crop=entropy&cs=tinysrgb&fit=max&h=200&w=300" alt="Fast Food">
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Info Section -->
-  <section id="about" class="info-section">
-    <div class="container info-content">
-      <h3>Visit Us</h3>
-      <p>Liberty Market, Sialkot Road, Gujranwala</p>
-      <p>Open till 1:00 AM</p>
-      <a href="https://wa.me/923001234567" target="_blank" class="btn">Order via WhatsApp</a>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p>Powered by <strong>AM Stack</strong></p>
-  </footer>
-
-  <script src="script.js"></script>
-  <script>feather.replace();</script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

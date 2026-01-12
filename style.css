@@ -1,171 +1,220 @@
-/* Root Colors */
 :root {
-  --deep-red: #B22222;
-  --charcoal-black: #1C1C1C;
-  --mustard-yellow: #FFC107;
+    --primary-yellow: #FFD700;
+    --bg-dark: #070707;
+    --bg-soft: #121212;
+    --glass: rgba(255, 255, 255, 0.05);
+    --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
-/* Global Styles */
 body {
-  margin: 0;
-  font-family: 'Arial', sans-serif;
-  background-color: var(--charcoal-black);
-  color: white;
+    background-color: var(--bg-dark);
+    color: white;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: hidden; /* Screen se bahar kuch nahi jaye ga */
 }
 
-/* Containers */
-.container {
-  max-width: 1200px;
-  margin: auto;
-  padding: 0 1rem;
+.text-yellow { color: var(--primary-yellow); }
+
+/* --- Navbar Styling --- */
+.custom-nav {
+    background: rgba(10, 10, 10, 0.85);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255, 215, 0, 0.15);
+    padding: 12px 0;
+    z-index: 1050;
 }
 
-/* Header */
-.header {
-  position: sticky;
-  top: 0;
-  z-index: 50;
-  background-color: var(--charcoal-black);
-  padding: 1rem 0;
-  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
-}
-.logo {
-  color: var(--deep-red);
-  font-size: 1.8rem;
-  font-weight: bold;
-  display: inline-block;
-}
-.nav-desktop a {
-  margin-left: 1.5rem;
-  text-decoration: none;
-  color: white;
-  transition: color 0.3s;
-}
-.nav-desktop a:hover {
-  color: var(--mustard-yellow);
-}
-.btn {
-  background-color: var(--deep-red);
-  padding: 0.5rem 1rem;
-  border-radius: 6px;
-  font-weight: bold;
-  color: white;
-  text-decoration: none;
-  transition: all 0.3s;
-}
-.btn:hover {
-  background-color: var(--mustard-yellow);
-  color: black;
+.navbar-brand {
+    font-size: clamp(18px, 4vw, 24px); /* Responsive Font */
+    font-weight: 900;
+    letter-spacing: -1px;
+    color: #fff !important;
 }
 
-/* Mobile */
-.mobile-toggle {
-  display: none;
-  cursor: pointer;
-}
-.nav-mobile {
-  display: none;
-  flex-direction: column;
-  padding: 1rem;
-  gap: 1rem;
-}
-
-/* Hero */
-.hero {
-  background-color: var(--deep-red);
-  text-align: center;
-  padding: 8rem 1rem;
-}
-.hero h2 {
-  font-size: 3rem;
-  font-weight: 800;
-  margin-bottom: 1rem;
-}
-.hero p {
-  font-size: 1.25rem;
-  margin-bottom: 2rem;
-}
-.hero-btn {
-  font-size: 1.2rem;
+/* Responsive Search Bar */
+.nav-search {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50px;
+    padding: 8px 20px;
+    width: 100%;
+    max-width: 350px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s;
 }
 
-/* Menu Section */
-.menu-section {
-  padding: 5rem 1rem;
-  text-align: center;
-}
-.menu-section h3 {
-  font-size: 2.5rem;
-  margin-bottom: 3rem;
-  color: var(--deep-red);
-}
-.menu-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 2rem;
-}
-.menu-card {
-  background-color: var(--charcoal-black);
-  padding: 1.5rem;
-  border-radius: 10px;
-  transition: transform 0.3s, box-shadow 0.3s;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.4);
-}
-.menu-card:hover {
-  transform: scale(1.05);
-  box-shadow: 0 6px 15px rgba(0,0,0,0.6);
-}
-.menu-card h4 {
-  color: var(--mustard-yellow);
-  margin-bottom: 1rem;
-}
-.menu-card ul {
-  list-style: none;
-  padding: 0;
-}
-.menu-card ul li {
-  display: flex;
-  justify-content: space-between;
-  margin-bottom: 0.5rem;
-}
-.menu-card img {
-  width: 100%;
-  border-radius: 8px;
-  margin-top: 1rem;
+.nav-search input {
+    background: transparent;
+    border: none;
+    color: white;
+    width: 100%;
+    outline: none;
+    font-size: 14px;
 }
 
-/* Info Section */
-.info-section {
-  background-color: var(--charcoal-black);
-  padding: 5rem 1rem;
-  text-align: center;
-}
-.info-section h3 {
-  color: var(--deep-red);
-  font-size: 2rem;
-  margin-bottom: 1rem;
-}
-.info-section p {
-  font-size: 1.1rem;
-  margin-bottom: 1rem;
-}
-
-/* Footer */
-footer {
-  background-color: var(--deep-red);
-  text-align: center;
-  padding: 1rem;
-  color: white;
+/* WhatsApp & Cart */
+.nav-whatsapp {
+    background: #25d366;
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s;
 }
 
-/* Responsive */
-@media(min-width: 768px){
-  .nav-desktop { display: flex; align-items: center; }
-  .mobile-toggle { display: none; }
-  .menu-grid { grid-template-columns: repeat(3,1fr); }
+.nav-cart {
+    position: relative;
+    color: white;
+    cursor: pointer;
+    background: var(--glass);
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
 }
-@media(max-width: 767px){
-  .nav-desktop { display: none; }
-  .mobile-toggle { display: block; }
-  .nav-mobile { display: none; flex-direction: column; }
+
+.cart-count {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: var(--primary-yellow);
+    color: black;
+    font-size: 10px;
+    font-weight: 800;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 2px solid var(--bg-dark);
+}
+
+.nav-link{
+  color: white !important;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    min-height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1400');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 60px 0;
+}
+
+.section-heading {
+    font-weight: 800;
+    font-size: clamp(1.8rem, 6vw, 2.8rem);
+    border-left: 5px solid var(--primary-yellow);
+    padding-left: 15px;
+    margin-bottom: 30px;
+}
+
+/* --- Food Cards --- */
+.food-card {
+    background: var(--bg-soft);
+    border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.05);
+    transition: var(--transition);
+    overflow: hidden;
+    height: 100%;
+}
+
+.food-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    border-color: var(--primary-yellow);
+    box-shadow: 0 15px 40px rgba(255, 215, 0, 0.2);
+}
+
+.img-box {
+    overflow: hidden;
+    width: 100%;
+    height: 180px;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.food-card:hover .img-box img {
+    transform: scale(1.1);
+}
+
+/* --- Buttons --- */
+.btn-main, .btn-outline {
+    padding: 10px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.btn-main { background: var(--primary-yellow); color: black; border: 1px solid var(--primary-yellow); }
+.btn-outline { border: 2px solid var(--primary-yellow); color: var(--primary-yellow); }
+
+.btn-main:hover { background: white; border-color: white; color: black; }
+
+.add-cart-btn {
+    background: transparent;
+    border: 1px solid var(--primary-yellow);
+    color: var(--primary-yellow);
+    width: 100%;
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 8px 0;
+    transition: 0.3s ease;
+    margin-top: 10px;
+}
+
+.add-cart-btn:hover {
+    background: var(--primary-yellow);
+    color: black;
+    box-shadow: 0 0 15px var(--primary-yellow);
+}
+
+/* --- MEDIA QUERIES (The Real Responsiveness) --- */
+
+/* Tablets & Mobile */
+@media (max-width: 991px) {
+    .navbar-collapse {
+        background: rgba(10, 10, 10, 0.98);
+        padding: 20px;
+        border-bottom: 2px solid var(--primary-yellow);
+    }
+}
+
+/* Small Mobile (480px and down) */
+@media (max-width: 480px) {
+    .hero-section { min-height: 60vh; }
+    .img-box { height: 140px; }
+    .food-card h6 { font-size: 0.95rem; font-weight: 700; }
+    .price { font-size: 0.9rem; }
+    .btn-main, .btn-outline { padding: 8px 18px; font-size: 14px; }
+}
+
+/* Extra Small (Galaxy Fold / 280px - 320px) */
+@media (max-width: 320px) {
+    .navbar-brand { font-size: 16px; }
+    .section-heading { font-size: 1.5rem; }
+    .img-box { height: 110px; }
+    .food-card { padding-bottom: 5px; }
+    .add-cart-btn { font-size: 12px; padding: 5px 0; }
+    .nav-whatsapp span { display: none; } /* Sirf icon dikhao */
 }
